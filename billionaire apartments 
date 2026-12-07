@@ -1,0 +1,496 @@
+COMPLETE PROJECT: PROFESSIONAL KENYA APARTMENT & HOTEL BOOKING WEBSITE
+
+PROJECT OBJECTIVE
+
+Act as a senior full-stack software engineer, UI/UX designer and web developer.
+
+Build a complete, modern, premium and fully functional apartment and hotel booking website for the Kenyan market.
+
+The website will advertise approximately 15 apartments and hotels located in different areas of Kenya, particularly Nairobi.
+
+This must be a professional accommodation booking platform, not just a landing page or visual demonstration.
+
+Use a premium hotel-style design, attractive backgrounds, professional apartment photography, modern navigation and a smooth customer booking experience.
+
+1. WEBSITE DESIGN AND BRANDING
+
+Create an elegant, luxurious and trustworthy website.
+
+Homepage heading:
+
+"FIND YOUR PERFECT STAY IN KENYA"
+
+Subtitle:
+
+"Discover comfortable, fully furnished apartments and quality accommodation at affordable prices. Book your next stay with confidence."
+
+Design requirements:
+
+- Beautiful full-width homepage background images.
+- Premium apartment and hotel photography.
+- Modern typography.
+- Attractive colours and professional layouts.
+- Smooth animations and transitions.
+- Beautiful apartment cards.
+- Mobile-first responsive design.
+- Professional navigation bar.
+- Elegant footer.
+- Fast loading and SEO optimization.
+
+Create a professional logo and make the website branding configurable.
+
+2. HOMEPAGE STRUCTURE
+
+The homepage must include:
+
+1. Hero section with beautiful apartment background photography.
+2. Apartment search functionality.
+3. Featured apartments.
+4. Popular locations.
+5. Special accommodation offers.
+6. Why choose us section.
+7. Guest testimonials.
+8. Security and customer trust section.
+9. Frequently asked questions.
+10. Contact and WhatsApp section.
+11. Professional footer.
+
+Include clear buttons:
+
+- Explore Apartments.
+- Book Now.
+- View Details.
+- Contact Us.
+- Sign In.
+- Create Account.
+
+3. APARTMENT AND HOTEL LISTINGS
+
+Create an individual page for every property.
+
+Every property must have:
+
+- Property name.
+- Location.
+- Detailed description.
+- High-quality photographs.
+- Image gallery.
+- Bedroom configuration.
+- Bathroom facilities.
+- Furniture and interior details.
+- Bed types.
+- Kitchen facilities.
+- Wi-Fi availability.
+- Hot water availability.
+- Electricity availability.
+- Parking facilities.
+- Security arrangements.
+- Privacy information.
+- Nearby shopping centres and landmarks.
+- Price per night in KES.
+- Guest capacity.
+- Availability calendar.
+- Booking button.
+- WhatsApp enquiry button.
+
+Descriptions should professionally explain the comfort, furniture, cleanliness, facilities and overall accommodation experience.
+
+Do not invent facilities, addresses or security features. Allow the administrator to verify and update all property information.
+
+4. INITIAL PROPERTY INFORMATION
+
+Use the following information from my handwritten property notes as draft listings.
+
+PROPERTY 1: ARIANA APARTMENT / DUNHILL
+
+- 1-bedroom: KSh 5,000 per night.
+- 2-bedroom: KSh 8,000 per night.
+- Location noted: Denis Pritt Road.
+
+PROPERTY 2: APARTMENT – NAME TO BE CONFIRMED
+
+- 1-bedroom: KSh 5,000 per night.
+- 2-bedroom: KSh 8,000 per night.
+- Location noted: Waiyaki Way, Westlands.
+
+PROPERTY 3: SUNLINK HOTEL
+
+- Room rate: KSh 2,666 per night.
+- Location noted: Muringa Road.
+
+PROPERTY 4: BLUES
+
+- 1-bedroom: KSh 6,069 per night.
+- Location noted: Kayole Spine Road, Umoja.
+
+PROPERTY 5: JUPITER GUEST
+
+- 1-bedroom: KSh 3,002 per night.
+- Location noted: Lang'ata Road, with Westlands also mentioned in the notes. Verify the correct location.
+
+PROPERTY 6: THEP HOTEL
+
+- Rate: KSh 2,902.
+- Location noted: Westlands.
+- Verify room category and property name.
+
+PROPERTY 7: PARK INN
+
+- 3-bedroom: KSh 14,598 per night.
+- Location noted: Waiyaki Way, Westlands.
+
+PROPERTY 8: INK HOTEL
+
+- Rate: KSh 1,425.
+- Location noted: CBD, River Road.
+- Verify room category.
+
+IMPORTANT:
+These are draft records transcribed from handwritten notes. Preserve the supplied prices and details as provisional information. Do not silently change them or publish uncertain details as verified facts.
+
+Create editable records for all properties so I can add the remaining apartments and correct any mistakes.
+
+Support at least 15 properties, with multiple room types under one property.
+
+5. PROPERTY PHOTOGRAPHS
+
+Every apartment must have its own professional image gallery.
+
+Show:
+
+- Living rooms.
+- Bedrooms.
+- Kitchens.
+- Bathrooms.
+- Dining areas.
+- Exterior views.
+- Available facilities.
+
+Use appropriate attractive demonstration images during development, but clearly identify them as placeholders.
+
+Allow the administrator to upload actual property photographs and replace placeholder images.
+
+Do not present photographs of unrelated properties as genuine pictures of the listed accommodation.
+
+6. CUSTOMER REGISTRATION AND LOGIN
+
+Implement a complete customer account system using Supabase Authentication.
+
+Registration must require:
+
+- Full name.
+- Email address.
+- Password.
+- Password confirmation.
+
+Customers should be able to:
+
+- Create accounts.
+- Sign in using email and password.
+- Sign out.
+- Reset forgotten passwords.
+- Update their profile.
+- View their booking history.
+- Check booking status.
+- View payment history.
+- Access booking confirmations.
+
+Create an attractive customer dashboard.
+
+Use secure authentication and protect private customer information.
+
+7. APARTMENT BOOKING SYSTEM
+
+Create a complete booking process.
+
+Customers must be able to:
+
+1. Select an apartment.
+2. Select a room type.
+3. Choose check-in date.
+4. Choose check-out date.
+5. Enter number of guests.
+6. Enter their contact information.
+7. View the booking price.
+8. Submit their reservation.
+9. Proceed to payment.
+10. Receive booking confirmation.
+
+Calculate the total price automatically based on the number of nights.
+
+Prevent double bookings using database-level availability checks and appropriate transaction handling.
+
+Display:
+
+- Pending bookings.
+- Confirmed bookings.
+- Cancelled bookings.
+- Completed bookings.
+
+8. INTEGRATE INTASEND PAYMENTS
+
+Integrate my existing IntaSend account.
+
+The payment system should support available Kenyan payment options, particularly M-Pesa.
+
+Requirements:
+
+- Secure payment initiation.
+- Payment reference generation.
+- Server-side payment verification.
+- Secure payment webhooks.
+- Transaction records.
+- Payment confirmation.
+- Failed payment notifications.
+- Booking payment status.
+- Customer payment receipts.
+
+Never confirm payments using screenshots or frontend-only responses.
+
+Store API credentials securely in server-side environment variables.
+
+Do not expose secret keys in frontend code or GitHub.
+
+Make payment amounts match the actual booking totals.
+
+9. WHATSAPP INTEGRATION
+
+Use this official WhatsApp number throughout the website:
+
++254786352223
+
+Implement:
+
+- Floating WhatsApp button on every page.
+- WhatsApp buttons on all apartment cards.
+- WhatsApp buttons on individual property pages.
+- WhatsApp contact in the footer.
+- WhatsApp contact on booking pages.
+
+Automatically open WhatsApp when customers click.
+
+Generate a prepared message containing:
+
+"Hello, I am interested in booking accommodation.
+
+Property: [Apartment Name]
+Location: [Property Location]
+Room Type: [Room Type]
+Check-in: [Check-in Date]
+Check-out: [Check-out Date]
+Guests: [Number of Guests]
+
+Kindly confirm availability and provide the booking requirements."
+
+Ensure the WhatsApp integration works on Android, iPhone and desktop.
+
+10. SECURITY AND CUSTOMER TRUST
+
+Create a dedicated section explaining why customers should book with us.
+
+Include:
+
+- Verified property information.
+- Secure customer accounts.
+- Secure payment processing.
+- Guest privacy.
+- Available property security arrangements.
+- Responsive customer support.
+- Transparent accommodation pricing.
+
+Allow the administrator to update security information for each property.
+
+Do not advertise unverified security features.
+
+11. CUSTOMER TESTIMONIALS
+
+Create an attractive testimonials section.
+
+Include:
+
+- Customer names.
+- Customer feedback.
+- Star ratings.
+- Attractive testimonial cards.
+- Mobile-friendly testimonial slider.
+
+Create an administrator approval system for customer reviews.
+
+Do not fabricate real customer testimonials. Use clearly labelled demonstration content until genuine reviews are collected.
+
+12. ADMINISTRATOR DASHBOARD
+
+Create a secure administrator dashboard.
+
+The administrator must be able to:
+
+PROPERTY MANAGEMENT:
+
+- Add properties.
+- Edit property information.
+- Delete properties.
+- Upload photographs.
+- Manage room types.
+- Update prices.
+- Update locations.
+- Manage facilities.
+- Update security information.
+
+BOOKING MANAGEMENT:
+
+- View all bookings.
+- Confirm reservations.
+- Cancel bookings.
+- Check availability.
+- View customer details.
+- Manage check-in and check-out.
+
+PAYMENT MANAGEMENT:
+
+- View transactions.
+- Track payments.
+- Verify payment records.
+- View outstanding balances.
+- View completed payments.
+
+CUSTOMER MANAGEMENT:
+
+- View registered customers.
+- View booking history.
+- Manage customer enquiries.
+
+WEBSITE MANAGEMENT:
+
+- Manage testimonials.
+- Update homepage content.
+- Manage special offers.
+- Update contact information.
+
+DASHBOARD ANALYTICS:
+
+- Total properties.
+- Total bookings.
+- Available apartments.
+- Occupied apartments.
+- Total revenue.
+- Pending payments.
+- Monthly booking statistics.
+
+Protect administrator functions with role-based access control.
+
+13. DATABASE AND SUPABASE
+
+Use Supabase for:
+
+- PostgreSQL database.
+- Customer authentication.
+- Property records.
+- Room types.
+- Property photographs.
+- Customer profiles.
+- Booking records.
+- Payment records.
+- Testimonials.
+- Administrator roles.
+
+Create appropriate database relationships.
+
+Configure Row Level Security (RLS).
+
+Customers must only access their own private account and booking information.
+
+Only authorized administrators can manage properties, payments and website content.
+
+14. TECHNICAL REQUIREMENTS
+
+Use a modern technology stack:
+
+- Next.js.
+- TypeScript.
+- Tailwind CSS.
+- Supabase.
+- IntaSend.
+- GitHub.
+- Vercel.
+
+Use secure server-side API routes for sensitive operations.
+
+Create reusable components and maintain clean, organized code.
+
+Include proper error handling and loading states.
+
+Make every button and form functional.
+
+15. WEBSITE RESPONSIVENESS
+
+The website must work properly on:
+
+- Android smartphones.
+- iPhones.
+- Tablets.
+- Laptops.
+- Desktop computers.
+
+Ensure mobile navigation is easy to use.
+
+Optimize images and website performance.
+
+16. DEPLOYMENT AND CONFIGURATION
+
+Prepare the complete project for GitHub and Vercel deployment.
+
+Include:
+
+- Environment variable configuration.
+- Supabase setup instructions.
+- IntaSend integration instructions.
+- Database migration files.
+- README documentation.
+- Deployment instructions.
+- Security configuration.
+
+Do not hardcode private credentials.
+
+Do not deploy incomplete or broken functionality.
+
+17. FINAL TESTING
+
+Before considering the project complete, test:
+
+1. Homepage navigation.
+2. Apartment search.
+3. Property detail pages.
+4. Customer registration.
+5. Customer login.
+6. Password reset.
+7. Booking submission.
+8. Availability checking.
+9. Price calculations.
+10. IntaSend payment integration.
+11. Payment verification.
+12. WhatsApp buttons.
+13. Customer dashboard.
+14. Administrator dashboard.
+15. Mobile responsiveness.
+
+Fix errors before deployment.
+
+FINAL INSTRUCTION
+
+Build the complete professional accommodation booking platform.
+
+Do not stop after creating the homepage.
+
+Do not create fake payment functionality.
+
+Do not leave important buttons inactive.
+
+Do not invent property information.
+
+Make the system scalable so I can add more apartments in the future.
+
+Start by inspecting the existing project and preserving any working functionality. Then implement the complete upgraded website, database architecture, authentication, booking system, payment integration and administration dashboard.
+
+If a required service or credential is not yet connected, prepare the integration and clearly tell me what I need to configure.
+
+My goal is to have a beautiful, trustworthy, fully functional Kenyan apartment and hotel booking website that customers can use to discover accommodation, register, book and pay online.
